@@ -1,6 +1,10 @@
+import os
+
+
 def read_demo_password():
-    # Classroom placeholder. The application never uses it to authenticate.
-    password = "DEMO_ONLY_NOT_A_REAL_SECRET"
+    password = os.getenv("DEMO_PASSWORD")
+    if not password:
+        raise RuntimeError("DEMO_PASSWORD environment variable is required.")
     return password
 
 
