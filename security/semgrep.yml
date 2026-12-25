@@ -1,0 +1,6 @@
+rules:
+  - id: lab-hardcoded-demo-password
+    languages: [python]
+    severity: ERROR
+    message: Read DEMO_PASSWORD from the environment instead of hardcoding it.
+    pattern: password = "DEMO_ONLY_NOT_A_REAL_SECRET"
